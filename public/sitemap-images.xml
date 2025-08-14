@@ -12,6 +12,19 @@
       <image:caption>Bay Leaf EU - First South Indian Restaurant in Singen, Germany</image:caption>
     </image:image>
     
+    <!-- Hero Images -->
+    <image:image>
+      <image:loc>https://www.bay-leaf.eu/this3.png</image:loc>
+      <image:title>Bay Leaf Restaurant Hero Background</image:title>
+      <image:caption>Traditional South Indian restaurant ambiance and decor</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://www.bay-leaf.eu/thiruvalluvar%20wo%20bg%20final.png</image:loc>
+      <image:title>Thiruvalluvar - Tamil Poet and Philosopher</image:title>
+      <image:caption>Honoring Tamil culture and heritage at Bay Leaf Restaurant</image:caption>
+    </image:image>
+    
     <!-- Menu Images -->
     <image:image>
       <image:loc>https://www.bay-leaf.eu/Menu/1%20Final%20menu%20A4%20-1.jpg</image:loc>
@@ -43,6 +56,19 @@
       <image:caption>Traditional Indian drinks and modern beverage options</image:caption>
     </image:image>
     
+    <!-- About Section Images -->
+    <image:image>
+      <image:loc>https://www.bay-leaf.eu/about%20us%20pic/For%20about%201.jpg</image:loc>
+      <image:title>Bay Leaf Restaurant Interior</image:title>
+      <image:caption>Elegant dining atmosphere with traditional South Indian decor</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://www.bay-leaf.eu/thanjavur%20temple%20-Photoroom.png</image:loc>
+      <image:title>Thanjavur Brihadisvara Temple</image:title>
+      <image:caption>UNESCO World Heritage Site representing Tamil architectural heritage</image:caption>
+    </image:image>
+    
     <!-- Gallery Food Images -->
     <image:image>
       <image:loc>https://www.bay-leaf.eu/BAyLeafGallerypics1/BestalooparathasingenHohentwiel.jpg</image:loc>
@@ -62,6 +88,18 @@
       <image:caption>Traditional South Indian breakfast items including dosa, idli, and sambar</image:caption>
     </image:image>
     
+    <image:image>
+      <image:loc>https://www.bay-leaf.eu/BAyLeafGallerypics1/chettinadchickenTraditionalfoodSingen.jpeg</image:loc>
+      <image:title>Chettinad Chicken Traditional Food Singen</image:title>
+      <image:caption>Authentic Chettinad chicken curry with traditional Tamil spices</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://www.bay-leaf.eu/BAyLeafGallerypics1/ChettinadMuttonKuzhambuTraditionellessingen.jpg</image:loc>
+      <image:title>Chettinad Mutton Kuzhambu Traditional Singen</image:title>
+      <image:caption>Traditional Chettinad mutton curry prepared with authentic spices</image:caption>
+    </image:image>
+    
     <!-- Restaurant Interior Images -->
     <image:image>
       <image:loc>https://www.bay-leaf.eu/BAyLeafGallerypics2/Beautiful%20restaurant%20in%20singenmAugust-Ruf-Stra%C3%9Fe.jpeg</image:loc>
@@ -73,6 +111,31 @@
       <image:loc>https://www.bay-leaf.eu/BAyLeafGallerypics2/Das%20erste%20s%C3%BCdindische%20Restaurant%20in%20Singen.jpeg</image:loc>
       <image:title>Das erste südindische Restaurant in Singen</image:title>
       <image:caption>The first South Indian restaurant in Singen, Germany</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://www.bay-leaf.eu/BAyLeafGallerypics1/DasschöneAmbientebeimEssenSingen.webp</image:loc>
+      <image:title>Das schöne Ambiente beim Essen Singen</image:title>
+      <image:caption>Beautiful dining ambiance at Bay Leaf Restaurant</image:caption>
+    </image:image>
+    
+    <!-- Specialty Dishes -->
+    <image:image>
+      <image:loc>https://www.bay-leaf.eu/BAyLeafGallerypics1/mutton%20briyani%20Würzige%20BiryaniSingen.jpg</image:loc>
+      <image:title>Mutton Biryani Würzige Biryani Singen</image:title>
+      <image:caption>Aromatic mutton biryani with traditional spices</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://www.bay-leaf.eu/BAyLeafGallerypics1/pepper%20chicken%20Scharfe%20südindische%20Gerichte%20in%20Singen.jpg</image:loc>
+      <image:title>Pepper Chicken Scharfe südindische Gerichte in Singen</image:title>
+      <image:caption>Spicy pepper chicken - authentic South Indian specialty</image:caption>
+    </image:image>
+    
+    <image:image>
+      <image:loc>https://www.bay-leaf.eu/BAyLeafGallerypics2/Beste%20Dosa%20in%20SingenAugust-Ruf-Stra%C3%9Fe.jpeg</image:loc>
+      <image:title>Beste Dosa in Singen August-Ruf-Straße</image:title>
+      <image:caption>Best dosa in Singen - crispy and authentic South Indian crepe</image:caption>
     </image:image>
     
   </url>
