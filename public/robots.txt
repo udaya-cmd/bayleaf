@@ -39,6 +39,9 @@ Sitemap: https://www.bay-leaf.eu/sitemap.xml
 Sitemap: https://www.bay-leaf.eu/sitemap-images.xml
 Sitemap: https://www.bay-leaf.eu/sitemap-menu.xml
 
+# Additional sitemap for local SEO
+Sitemap: https://www.bay-leaf.eu/sitemap-local.xml
+
 # Additional information for crawlers
 # Restaurant/food service site - allow image indexing
 Allow: /assets/
@@ -61,3 +64,10 @@ Allow: /*.jpeg$
 Allow: /*.webp$
 Allow: /*.svg$
 Allow: /*.ico$
+
+# Local business information
+# Restaurant: Bay Leaf EU
+# Address: August-Ruf-Straße 16, 78224 Singen, Germany  
+# Phone: +49 7731 66785
+# Cuisine: South Indian, Tamil
+# Hours: Tue-Sun 11:30-14:30, 17:30-22:00

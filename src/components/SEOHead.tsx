@@ -8,15 +8,17 @@ interface SEOHeadProps {
   image?: string;
   url?: string;
   type?: string;
+  structuredData?: object;
 }
 
 const SEOHead: React.FC<SEOHeadProps> = ({
   title = "Bay Leaf EU | Authentic South Indian Restaurant in Singen",
-  description = "Experience authentic South Indian flavors at Bay Leaf EU, Singen's first Tamil restaurant. Traditional dosas, aromatic biryanis, spicy curries. Book your table today!",
-  keywords = "South Indian Restaurant Singen, Tamil Restaurant Germany, Dosa Singen, Biryani Singen, Indian Restaurant Germany",
+  description = "Bay Leaf EU - Singen's first authentic South Indian & Tamil restaurant. Traditional dosas, aromatic biryanis, Chettinad specialties. August-Ruf-Straße 16. Open Tue-Sun. Book now!",
+  keywords = "South Indian Restaurant Singen, Tamil Restaurant Germany, Dosa Singen, Biryani Singen, Chettinad Cuisine Singen, Indian Restaurant Germany, authentic Tamil cuisine, restaurant near me, takeaway Singen",
   image = "/faviconv2.png",
   url = "https://www.bay-leaf.eu/",
-  type = "website"
+  type = "website",
+  structuredData
 }) => {
   const { language } = useLanguage();
 
@@ -66,6 +68,20 @@ const SEOHead: React.FC<SEOHeadProps> = ({
     if (canonical) {
       const canonicalUrl = language === 'de' ? 'https://www.bay-leaf.eu/de/' : 'https://www.bay-leaf.eu/';
       canonical.setAttribute('href', canonicalUrl);
+    }
+
+    // Add structured data if provided
+    if (structuredData) {
+      const existingScript = document.querySelector('script[type="application/ld+json"][data-dynamic]');
+      if (existingScript) {
+        existingScript.remove();
+      }
+      
+      const script = document.createElement('script');
+      script.type = 'application/ld+json';
+      script.setAttribute('data-dynamic', 'true');
+      script.textContent = JSON.stringify(structuredData);
+      document.head.appendChild(script);
     }
 
   }, [localizedTitle, localizedDescription, language]);

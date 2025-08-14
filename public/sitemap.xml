@@ -8,7 +8,7 @@
   <!-- Main Page -->
   <url>
     <loc>https://www.bay-leaf.eu/</loc>
-    <lastmod>2025-01-15</lastmod>
+    <lastmod>2025-01-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -21,7 +21,7 @@
   <!-- German Version -->
   <url>
     <loc>https://www.bay-leaf.eu/de/</loc>
-    <lastmod>2025-01-15</lastmod>
+    <lastmod>2025-01-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -29,7 +29,7 @@
   <!-- English Version -->
   <url>
     <loc>https://www.bay-leaf.eu/en/</loc>
-    <lastmod>2025-01-15</lastmod>
+    <lastmod>2025-01-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -37,7 +37,7 @@
   <!-- Hero Section -->
   <url>
     <loc>https://www.bay-leaf.eu/#hero</loc>
-    <lastmod>2025-01-15</lastmod>
+    <lastmod>2025-01-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -69,9 +69,31 @@
   <!-- Contact Section -->
   <url>
     <loc>https://www.bay-leaf.eu/#contact</loc>
-    <lastmod>2025-01-15</lastmod>
+    <lastmod>2025-01-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  
+  <!-- Location-based URLs -->
+  <url>
+    <loc>https://www.bay-leaf.eu/singen-restaurant</loc>
+    <lastmod>2025-01-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.bay-leaf.eu/south-indian-restaurant-germany</loc>
+    <lastmod>2025-01-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.bay-leaf.eu/tamil-restaurant-singen</loc>
+    <lastmod>2025-01-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   
   <!-- Menu Categories -->
